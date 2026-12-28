@@ -1,0 +1,1674 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Task 5 Service Version Enumeration Atchaya)
+/Subject (ITA1429 \205 Ethical Hacking Assignment)
+/Author (M\056 Atchaya \174 192411088)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 12 0 R 16 0 R 20 0 R 24 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4366
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 178.4257 0 Td (SIMATS ENGINEERING) Tj T* -178.4257 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 65.20817 0 Td (SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj T* -65.20817 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 745.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 104.6432 0 Td (ITA14 \226 ETHICAL HACKING | ASSIGNMENT 1 \226 CO1) Tj T* -104.6432 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 739.3701 cm
+Q
+q
+1 0 0 1 57.02362 701.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F3 16 Tf 19 TL 28.39817 0 Td (SERVICE AND VERSION ENUMERATION AND BANNER) Tj T* 168.656 0 Td (GRABBING) Tj T* -197.0542 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 682.3701 cm
+q
+BT 1 0 0 1 0 3 Tm 129.5692 0 Td 14 TL /F3 11 Tf 0 0 0 rg (Name: M. Atchaya) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  Register No.: 192411088) Tj T* -129.5692 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 674.3701 cm
+Q
+q
+1 0 0 1 57.02362 654.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (TASK 5 \226 QUESTION AND ANSWER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 633.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (QUESTION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 562.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 55.4 Tm /F3 9.6 Tf 13 TL 2.697568 Tw (A. Manual banner grabbing: Explain how netcat/telnet connections read a service greeting banner. B. Nmap) Tj T* 0 Tw .414139 Tw (service/version detection \(-sV/-A\): Explain how Nmap fingerprints service name, version and sometimes OS. C. NSE) Tj T* 0 Tw .483657 Tw (scripted enumeration: Explain how Nmap Scripting Engine scripts such as smb-enum-shares and http-enum extract) Tj T* 0 Tw .614365 Tw (service-specific details. Compare completeness, false-banner resistance and time; map at least three service versions) Tj T* 0 Tw (to public CVEs and CVSS scores; explain deliberate re-banding and recommend a harder-to-fool technique.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 542.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Answer \226 Introduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 466.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 59.8 Tm /F2 10.2 Tf 14 TL 1.836182 Tw (Service and version enumeration identifies which network services are listening and attempts to determine their) Tj T* 0 Tw 1.694839 Tw (software and version. This information helps an assessor compare observed versions with vendor advisories and) Tj T* 0 Tw 3.34815 Tw (public vulnerability databases. In the SentryCare scenario, the target lab may contain HTTP/HTTPS, SMB,) Tj T* 0 Tw .063909 Tw (SSH/RDP, DNS and FTP services, including at least one deliberately outdated service. All checks must remain inside) Tj T* 0 Tw (the isolated lab and must not exploit the services.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 445.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (A. Manual banner grabbing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 397.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL .11295 Tw (Banner grabbing is the process of reading information voluntarily returned by a service when a client connects. Some) Tj T* 0 Tw 1.264934 Tw (services display a greeting containing the product name and version. Netcat \(nc\) or Telnet can be used to open a) Tj T* 0 Tw (connection to a known lab host and port. The assessor records the exact response, connection details and time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 376.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Illustrative lab commands) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 342.3701 cm
+q
+BT 1 0 0 1 0 17.8 Tm 14 TL /F4 10.2 Tf 0 0 0 rg (nc -nv 192.168.56.10 21) Tj /F2 10.2 Tf  T* /F4 10.2 Tf (telnet 192.168.56.10 25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 294.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL .26426 Tw (The port numbers above are examples \(FTP and SMTP respectively\). Use the actual open ports found in Task 4. Not) Tj T* 0 Tw .138497 Tw (every service sends a banner immediately; some require a protocol-specific request. A missing banner does not prove) Tj T* 0 Tw (that a service is absent.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+/F2-0 15 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 3475
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 63.39317 0 Td (SERVICE AND VERSION ENUMERATION AND BANNER GRABBING) Tj T* -63.39317 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (B. Nmap service/version detection \(-sV/-A\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 2.07281 Tw (Nmap\222s -sV option sends probes from its service fingerprint database and compares the responses with known) Tj T* 0 Tw 1.254122 Tw (patterns. It can identify a service and often its product/version. The -A option enables several advanced detection) Tj T* 0 Tw 1.26157 Tw (features, including OS detection, version detection, script scanning and traceroute; it is broader and may generate) Tj T* 0 Tw (more traffic than a simple version check.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Illustrative lab commands) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 618.3701 cm
+q
+BT 1 0 0 1 0 17.8 Tm 14 TL /F4 10.2 Tf 0 0 0 rg (nmap -sV -p 21,22,80,139,445 192.168.56.10) Tj /F2 10.2 Tf  T* /F4 10.2 Tf (nmap -A -p 21,22,80,139,445 192.168.56.10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 570.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL .562745 Tw (Use only ports confirmed as in-scope and open. The -sV result is an identification estimate, not a guarantee that the) Tj T* 0 Tw .11821 Tw (software is vulnerable. Operating-system and version fingerprints may be affected by proxies, banners, backports and) Tj T* 0 Tw (customised builds.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 549.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (C. NSE scripted enumeration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 487.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.780488 Tw (The Nmap Scripting Engine \(NSE\) runs scripts that gather additional service-specific information. For example,) Tj T* 0 Tw 3.242227 Tw (smb-enum-shares checks for discoverable SMB shares, while http-enum checks for common web paths and) Tj T* 0 Tw .012272 Tw (applications. Scripts can provide useful configuration details that a basic banner does not reveal. Script selection must) Tj T* 0 Tw (be deliberate: use safe, information-gathering scripts and avoid intrusive or exploit-oriented scripts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 466.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Illustrative lab commands) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 432.3701 cm
+q
+BT 1 0 0 1 0 17.8 Tm 14 TL /F4 10.2 Tf 0 0 0 rg (nmap --script smb-enum-shares -p 445 192.168.56.10) Tj /F2 10.2 Tf  T* /F4 10.2 Tf (nmap --script http-enum -p 80,443 192.168.56.10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 398.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.8 Tm /F2 10.2 Tf 14 TL .194437 Tw (NSE output should be reviewed for scope and sensitivity before it is included in a report. Do not collect or reproduce) Tj T* 0 Tw (patient data or private files.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 18 0 R
+/F2 8 0 R
+/F2-0 19 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 8135
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 63.39317 0 Td (SERVICE AND VERSION ENUMERATION AND BANNER GRABBING) Tj T* -63.39317 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Comparison of enumeration techniques) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 549.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 180 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Factor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Manual banner grabbing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Nmap -sV / -A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (NSE enumeration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 145 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Information) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 145 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Service greeting, if provided.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 21.8 Tm /F2 8.2 Tf 10 TL (Service/product/version) Tj T* -0.029383 Tw (fingerprint; -A adds OS and other) Tj T* 0 Tw (checks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 145 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Deeper service-specific details.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Completeness) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Limited to what the service) Tj T* (reveals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Broader protocol probes and) Tj T* (fingerprint database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Depends on selected script and) Tj T* (service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 75 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (False-banner resistance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Low; can trust a misleading) Tj T* (banner.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Better; probes behaviour as well) Tj T* (as banners.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Can reveal configuration) Tj T* (inconsistent with banner.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Fast for a few known ports;) Tj T* (manual effort grows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Usually efficient; -A performs) Tj T* (more checks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Varies by scripts and target) Tj T* (response.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Best role) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Quick initial observation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Primary version-identification) Tj T* (method.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Focused follow-up enumeration.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 180 m 481.2283 180 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 180 l S
+n 481.2283 0 m 481.2283 180 l S
+n 0 160 m 481.2283 160 l S
+n 0 120 m 481.2283 120 l S
+n 0 90 m 481.2283 90 l S
+n 0 60 m 481.2283 60 l S
+n 0 30 m 481.2283 30 l S
+n 120.3071 0 m 120.3071 180 l S
+n 240.6142 0 m 240.6142 180 l S
+n 360.9213 0 m 360.9213 180 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 529.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Version comparison record) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 495.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.8 Tm /F2 10.2 Tf 14 TL .62815 Tw (The exact strings must be copied from the lab outputs. The following is a blank reporting format; do not fill it with) Tj T* 0 Tw (guessed versions. Where methods disagree, retain each observation and investigate the discrepancy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 389.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 100 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Host:port) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.2457 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Manual banner) Tj T* ET
+Q
+Q
+q
+1 0 0 1 197.4913 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Nmap -sV) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293.737 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (NSE observation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 389.9827 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Validated version) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (192.168.56.10:21) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.2457 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 197.4913 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293.737 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 389.9827 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (192.168.56.10:22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.2457 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 197.4913 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293.737 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 389.9827 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (192.168.56.10:80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.2457 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 197.4913 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293.737 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 389.9827 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (192.168.56.10:445) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.2457 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 197.4913 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293.737 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 389.9827 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter result) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 100 m 481.2283 100 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 100 l S
+n 481.2283 0 m 481.2283 100 l S
+n 0 80 m 481.2283 80 l S
+n 0 60 m 481.2283 60 l S
+n 0 40 m 481.2283 40 l S
+n 0 20 m 481.2283 20 l S
+n 96.24567 0 m 96.24567 100 l S
+n 192.4913 0 m 192.4913 100 l S
+n 288.737 0 m 288.737 100 l S
+n 384.9827 0 m 384.9827 100 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 348.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F2 9 Tf 11.5 TL (A disagreement may occur because a banner is generic, the service is behind a proxy, a vendor has backported a security fix without) Tj T* (changing the visible version, or the probe did not identify the exact build. Validate with service documentation and package/build) Tj T* (information available inside the lab.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 22 0 R
+/F2 8 0 R
+/F2-0 23 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 5339
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 63.39317 0 Td (SERVICE AND VERSION ENUMERATION AND BANNER GRABBING) Tj T* -63.39317 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Mapping service versions to CVEs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .057473 Tw (A Common Vulnerabilities and Exposures \(CVE\) identifier names a publicly documented vulnerability. The National) Tj T* 0 Tw .583486 Tw (Vulnerability Database \(NVD\) provides vulnerability descriptions and CVSS severity information. SearchSploit can) Tj T* 0 Tw .375841 Tw (also help locate public exploit references, but the presence of an exploit reference does not establish that a particular) Tj T* 0 Tw (host is vulnerable. Match the exact product, version, platform and configuration before recording a CVE.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (CVE mapping method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 576.3701 cm
+q
+BT 1 0 0 1 0 59.8 Tm 14 TL /F2 10.2 Tf 0 0 0 rg (1. Copy the exact service/product/version string from the validated enumeration output.) Tj  T* (2. Confirm the vendor and product family; do not rely on a banner alone.) Tj  T* (3. Search the NVD or vendor security advisory for the exact version range.) Tj  T* (4. Record the CVE ID, CVSS base score, affected versions and source URL.) Tj  T* (5. State whether the lab build is confirmed affected, not affected, or requires further validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 490.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 80 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Service/version \(actual\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (CVE ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (CVSS base score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Validation / source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter validated service 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Research exact match) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record NVD score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (NVD/vendor advisory URL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter validated service 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Research exact match) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record NVD score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (NVD/vendor advisory URL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Enter validated service 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Research exact match) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record NVD score) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (NVD/vendor advisory URL) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 80 m 481.2283 80 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 80 l S
+n 481.2283 0 m 481.2283 80 l S
+n 0 60 m 481.2283 60 l S
+n 0 40 m 481.2283 40 l S
+n 0 20 m 481.2283 20 l S
+n 120.3071 0 m 120.3071 80 l S
+n 240.6142 0 m 240.6142 80 l S
+n 360.9213 0 m 360.9213 80 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 442.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL .54435 Tw (This table is intentionally left for the observed lab versions. The source assignment does not specify actual installed) Tj T* 0 Tw .32715 Tw (versions or scan results, so naming CVEs and scores without those facts would be misleading. Three valid mappings) Tj T* 0 Tw (must be completed after the lab enumeration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 421.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Understanding CVSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 359.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.61789 Tw (CVSS is a standard method for describing vulnerability severity using factors such as attack vector, complexity,) Tj T* 0 Tw 3.35733 Tw (privileges required, user interaction and impact. The CVSS base score describes the intrinsic severity of a) Tj T* 0 Tw .19941 Tw (vulnerability; it is not automatically the risk score for the hospital. Business impact, exposure, compensating controls) Tj T* 0 Tw (and asset importance must also be considered.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Contents 25 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 26 0 R
+/F2 8 0 R
+/F2-0 27 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+25 0 obj
+<<
+/Length 6245
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 63.39317 0 Td (SERVICE AND VERSION ENUMERATION AND BANNER GRABBING) Tj T* -63.39317 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Deliberate re-banding and reliable validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .66555 Tw (A service may be deliberately re-banded or configured to display a false, generic or altered version banner. Manual) Tj T* 0 Tw -0.001913 Tw (banner grabbing can then report the false value. Nmap -sV may be harder to fool because it sends protocol probes and) Tj T* 0 Tw 2.687153 Tw (compares multiple response characteristics rather than relying only on the greeting text. However, no remote) Tj T* 0 Tw (fingerprint is infallible. A proxy, custom implementation or carefully modified response can still mislead detection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Recommended approach) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 590.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .938612 Tw (Use multiple independent observations: manual banner, Nmap -sV fingerprint, safe NSE enumeration, and\227where) Tj T* 0 Tw .714196 Tw (permitted\227local package-manager or application inventory from the lab machine. Compare the results with vendor) Tj T* 0 Tw .925468 Tw (documentation. Local package/build inventory is often more authoritative for the installed software than a network) Tj T* 0 Tw (banner. Record uncertainty rather than forcing a single answer when evidence conflicts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 569.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Recommended enumeration strategy for SentryCare lab) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 423.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 140 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Use Task 4 results to identify open ports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (In-scope service list.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Capture manual banners where available.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 85 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Raw banner text.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Run Nmap -sV on discovered ports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Version fingerprint output.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Run selected safe NSE scripts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Service-specific configuration details.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Validate versions and research CVEs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Version/CVE/CVSS mapping table.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Document mismatches and confidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Evidence-based findings.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 140 m 481.2283 140 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 140 l S
+n 481.2283 0 m 481.2283 140 l S
+n 0 120 m 481.2283 120 l S
+n 0 100 m 481.2283 100 l S
+n 0 80 m 481.2283 80 l S
+n 0 60 m 481.2283 60 l S
+n 0 40 m 481.2283 40 l S
+n 0 20 m 481.2283 20 l S
+n 160.4094 0 m 160.4094 140 l S
+n 320.8189 0 m 320.8189 140 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 403.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 341.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.69411 Tw (Manual banner grabbing is quick but can be incomplete or misleading. Nmap service/version detection provides) Tj T* 0 Tw 1.432119 Tw (broader fingerprinting, while NSE scripts add deeper protocol-specific detail. Combining the three and validating) Tj T* 0 Tw 1.44795 Tw (with reliable local or vendor information reduces the chance of accepting a false banner. The final report should) Tj T* 0 Tw (include raw outputs and at least three CVE mappings based on actual lab versions, not assumed versions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 320.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Evidence checklist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 279.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F2 9 Tf 11.5 TL (Attach banner text, Nmap -sV or -A output, safe NSE output, the completed exact-version comparison table, three verified) Tj T* (CVE/CVSS mappings and a note explaining any re-banded banner. The commands and blank mapping table in this answer are) Tj T* (templates until executed in the lab.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 28
+0000000000 65535 f 
+0000000015 00000 n 
+0000000196 00000 n 
+0000000283 00000 n 
+0000000332 00000 n 
+0000000609 00000 n 
+0000005027 00000 n 
+0000005134 00000 n 
+0000005241 00000 n 
+0000005350 00000 n 
+0000005458 00000 n 
+0000005567 00000 n 
+0000005673 00000 n 
+0000005954 00000 n 
+0000009482 00000 n 
+0000009590 00000 n 
+0000009699 00000 n 
+0000009980 00000 n 
+0000018168 00000 n 
+0000018276 00000 n 
+0000018385 00000 n 
+0000018666 00000 n 
+0000024058 00000 n 
+0000024166 00000 n 
+0000024275 00000 n 
+0000024556 00000 n 
+0000030854 00000 n 
+0000030962 00000 n 
+trailer
+<<
+/Size 28
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+31071
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [29 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 29 0 R] >> >> >>
+endobj
+28 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:a7e79961-be50-45cd-b7ee-5cec1b12c4db   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-28T04:17:47.809463ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estart|∫flength^‘dnamenjumbf manifestcalgfsha256dhashX K˙p^π∞·Ÿ;óEà˚ EÉÍX)˝'[d8cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:e6ff6929-09d6-4e54-a439-054cf3d23453tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:a7e79961-be50-45cd-b7ee-5cec1b12c4db/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ∏"≈E}˝
+™-ÊÏ\ÔbŸÉ¶y?i”–]ÿÊ¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX IyÇÍ O“¥°Q√ªz∫˜çÓ¨@i@Ö°≤âGÀthdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe  V„,§E∏;ÀàÓ˜
+I<±cŒ∂Ÿ"3rÒICﬁ∞}J.≈VJ˘ù20261228041804.264675Z0Ä3ªÖÜ¥k6f†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" ,ó·Ø‰¸K˛ˇ´d™] w˘⁄¿"⁄Õ”∂Ø∑°0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄçıô…Kò&¥Bk∆øË—¸äÊÊˇ·ŒæZ"Œèj>iÆ°Ah
+óEòâÑÚJ÷XZXÚ¬8ÕÊóŸ9!d7Ê∆D˘‰^QEôÃ"7ønµ¡à(Ë_`ÇösŸ‡éöü>R[Ã3ë/	L=û°≥ﬂk±≠˚ŒpY#ÎSÓ◊J==<j_HôBÂô¨;°”dFw†eSHZ◊∂Äº˙ƒòãµÜZõ*}3Ì÷≤¿Üõtèë{Ó	Ωúñ∆c¸ORæ)Å4.'∏W<—å≈K¢Y˘\{F&,∆ïî0´OÂNv∫Òõ»U,,∏õ™ãÆ®\‹∂∑û0∞ú‹lê&=⁄‰ôØßª⁄à’˙„ΩÁÅÊÚ¡,°”Éç0ÿå€îñkØ]})…O¥¥Ow·˙-¢p–(∞Éu6R!Ì^i›˙uH∂Yué#´‰Ä≥íT“ÃêÉåºe˝Œ:€U{w'¡~¸÷2¯‰
+zLÁR éÍi´D›P`QCı€„˙erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261227170759Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261227170759Z†20270103170758Z°"0 0	+020161229170759Z°#0!0	+0°´{fª‡®±x„πÙ˜ú0	*ÜHÜ˜ ÇÅ >Q£Qπ∂mÍBÛÖpr[Z2’2"©⁄ó.•yªãQ?¿î /¥‰6∆˙Â8 ±ﬁ©Ùèê}Ò∂û=P’C3mÈv≤R«„nÇ ø{—«áW;*ò·K|tf˚ºß4Qè7Ó}·ﬁÌ$ΩÂÕËy©åYl,éØ©Ñæ∑˙}d„›J|MhÇS˝å⁄ÚîOøô}¿øg,ÉèÂ¢{Å+–G~©)BCì‚–”ﬂ˜©!v‹$H∆±ÑIxœı$iiõêsÒ|Jh>ÓÄ€ÇTtW‹•±Ä¢‹°ò78U3jo◊âBÁßå”πè€cù≤I*»ÙÑj!7]C˜-Âe¸JØ˜»Ã·u'?[jÀomEuNoÖPóÜq¯ò≠N7ÀX’/wÌ*À˙ãŒå…c$–¢pˇ)KiBø±ó√∑_üÿ3åPÎX±S‘∂x|¡€Îe\ÿ˘Ófµèº[+†IÖ,k∆¬¬D¶)“ÍQ™•‡;zS!—QüÊZ7â†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY 2V>ÿÖK?ZúâÊÑ…@◊Ü¥uŸ<ÍÁH0VÿŒï~É;{íÍ$¢Öx.öÌÆU>åÇæã1†Çû¬¥\#ïısueV)Ös\3µlﬁ}IƒõÃÏ`˝ÿE£˜Œ¿Í	˙.Yû√zBÁ°a≠i\\Ø¢c{Ñ—h†G_hBz&f,'5s}¸3∆UZq†|,yZÒÈ»)+E-dÅ¶5+p|çRøˇys»˝€à◊å59/∞÷#Y‚„;È∑ø≥ÃÏ~WoúFäΩàî
+´≠µı>˚-«·˙HYj`xr∑ÁBl@-¶úÄíD5>¨∆VZó2»§Eu$äN˛i"
+endstream
+endobj
+29 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 28 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000031710 00001 n 
+28 2
+0000031845 00000 n 
+0000056224 00000 n 
+trailer
+<< /Size 30 /Root 3 1 R /Prev 31071 >>
+startxref
+56420
+%%EOF

@@ -1,0 +1,1533 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Task 4 Nmap Host Port Discovery Atchaya)
+/Subject (ITA1429 \205 Ethical Hacking Assignment)
+/Author (M\056 Atchaya \174 192411088)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 13 0 R 17 0 R 21 0 R 25 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4348
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 178.4257 0 Td (SIMATS ENGINEERING) Tj T* -178.4257 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 65.20817 0 Td (SAVEETHA INSTITUTE OF MEDICAL AND TECHNICAL SCIENCES) Tj T* -65.20817 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 745.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 104.6432 0 Td (ITA14 \226 ETHICAL HACKING | ASSIGNMENT 1 \226 CO1) Tj T* -104.6432 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 739.3701 cm
+Q
+q
+1 0 0 1 57.02362 720.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 16 Tf 19 TL 74.16617 0 Td (HOST AND PORT DISCOVERY WITH NMAP) Tj T* -74.16617 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 701.3701 cm
+q
+BT 1 0 0 1 0 3 Tm 129.5692 0 Td 14 TL /F3 11 Tf 0 0 0 rg (Name: M. Atchaya) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj ( ) Tj (  Register No.: 192411088) Tj T* -129.5692 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 693.3701 cm
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (TASK 4 \226 QUESTION AND ANSWER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (QUESTION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 581.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 55.4 Tm /F3 9.6 Tf 13 TL 1.547832 Tw (A. TCP Connect scan \(-sT\): Explain how it completes the TCP three-way handshake. B. SYN stealth scan \(-sS\):) Tj T* 0 Tw .629308 Tw (Explain how it sends a SYN and reads the response without completing the handshake. C. UDP scan \(-sU\): Explain) Tj T* 0 Tw .891644 Tw (how it probes UDP ports and infers state from ICMP port-unreachable responses or service replies. Run the three) Tj T* 0 Tw 1.708768 Tw (scan types in the lab, compare speed, stealth, accuracy and privilege requirements, measure -T2/-T3/-T4 timing,) Tj T* 0 Tw (explain SYN scan visibility using Wireshark, and discuss 10% packet loss and UDP reliability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 561.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Answer \226 Scope and safety) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 485.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 59.8 Tm /F2 10.2 Tf 14 TL 1.36095 Tw (Nmap is a network discovery and security auditing tool. All commands below are intended only for the isolated,) Tj T* 0 Tw .34515 Tw (self-built lab subnet specified in the assignment. Replace the example network with the actual private lab subnet and) Tj T* 0 Tw 1.470545 Tw (confirm it is within the written Rules of Engagement. Do not scan the real SentryCare hospital or any public IP) Tj T* 0 Tw .274027 Tw (address without explicit written permission. The assignment is identification-only: do not exploit discovered services) Tj T* 0 Tw (or perform denial-of-service testing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (1. TCP Connect scan \(-sT\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 388.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 59.8 Tm /F2 10.2 Tf 14 TL 1.946075 Tw (A TCP Connect scan asks the operating system to establish a normal TCP connection to each target port. The) Tj T* 0 Tw .420272 Tw (connection follows the three-way handshake: the scanner sends SYN, the target responds with SYN/ACK if the port) Tj T* 0 Tw .561134 Tw (is listening, and the scanner sends ACK. If the port is closed, the target commonly responds with RST. Because the) Tj T* 0 Tw 2.01569 Tw (full connection is completed, this scan is straightforward and can work without raw-packet privileges on many) Tj T* 0 Tw (systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 367.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Example lab command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 347.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F4 10.2 Tf 14 TL (nmap -sT -T3 -oN task4_tcp_connect.txt 192.168.56.0/24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 313.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.8 Tm /F2 10.2 Tf 14 TL 1.15515 Tw (The output file stores the scan result in normal text format. The scan should be limited to the lab subnet, and the) Tj T* 0 Tw (duration and date should be recorded from the actual run.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Symbol
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F2-0 16 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 3315
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 126.1812 0 Td (HOST AND PORT DISCOVERY WITH NMAP) Tj T* -126.1812 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (2. SYN stealth scan \(-sS\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.459308 Tw (A SYN scan sends an initial SYN packet and analyses the response. If the target replies with SYN/ACK, Nmap) Tj T* 0 Tw .293108 Tw (generally sends RST instead of completing the TCP connection. If the target replies with RST, the port is considered) Tj T* 0 Tw .203188 Tw (closed. If there is no response or an ICMP filtering response, the port may be classified as filtered. It is often called a) Tj T* 0 Tw (half-open or stealth scan because it does not complete the ordinary TCP handshake.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Example lab command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 632.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F4 10.2 Tf 14 TL (sudo nmap -sS -T3 -oN task4_syn.txt 192.168.56.0/24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 584.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL 1.033812 Tw (Raw-packet scanning normally requires elevated privileges \(root/administrator\). The word \223stealth\224 does not mean) Tj T* 0 Tw 1.323057 Tw (invisible: firewalls, intrusion-detection systems and packet-capture tools can still detect SYN probes and repeated) Tj T* 0 Tw (connection attempts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 563.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (3. UDP scan \(-sU\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 501.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL -0.004959 Tw (UDP is connectionless, so there is no TCP handshake. Nmap sends UDP probes and interprets replies. A UDP service) Tj T* 0 Tw -0.083159 Tw (response indicates that the port is open. An ICMP port-unreachable response usually indicates that it is closed. If there) Tj T* 0 Tw .025366 Tw (is no response, Nmap may report open|filtered because a firewall may have dropped the probe or an open service may) Tj T* 0 Tw (simply not have replied.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 480.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Example lab command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 460.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F4 10.2 Tf 14 TL (sudo nmap -sU -T3 -oN task4_udp.txt 192.168.56.0/24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 426.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.8 Tm /F2 10.2 Tf 14 TL 1.130187 Tw (UDP scans can be slower because many UDP services do not respond to generic probes and Nmap must wait for) Tj T* 0 Tw (timeouts. Use a small, authorised port range for a controlled lab exercise where appropriate.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 19 0 R
+/F2 8 0 R
+/F2-0 20 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 7921
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 126.1812 0 Td (HOST AND PORT DISCOVERY WITH NMAP) Tj T* -126.1812 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Comparison of scan techniques) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 529.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 200 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Factor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (TCP Connect \(-sT\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (SYN \(-sS\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 185 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (UDP \(-sU\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 165 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Completes TCP handshake.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 155 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (SYN probe; usually resets after) Tj T* (SYN/ACK.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 155 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Sends UDP probes; interprets) Tj T* (service/ICMP replies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Speed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Often slower than SYN due to) Tj T* (full connections.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Usually efficient for TCP port) Tj T* (discovery.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 125 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Often slow because of silence) Tj T* (and timeouts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Visibility) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Creates completed connections,) Tj T* (visible in logs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Still detectable by packet) Tj T* (monitoring/IDS.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (UDP and ICMP probes can be) Tj T* (logged.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 75 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Filtered-port accuracy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Filtered ports may remain) Tj T* (uncertain.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Filtered ports may remain) Tj T* (uncertain.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Silence commonly yields) Tj T* (open|filtered ambiguity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Privileges) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Often no elevated privileges) Tj T* (needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Usually root/administrator) Tj T* (needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Usually root/administrator) Tj T* (needed for raw probes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Best use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Simple TCP checks and) Tj T* (compatibility.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Efficient TCP discovery in an) Tj T* (authorised lab.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Discovering UDP services such) Tj T* (as DNS.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 200 m 481.2283 200 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 200 l S
+n 481.2283 0 m 481.2283 200 l S
+n 0 180 m 481.2283 180 l S
+n 0 150 m 481.2283 150 l S
+n 0 120 m 481.2283 120 l S
+n 0 90 m 481.2283 90 l S
+n 0 60 m 481.2283 60 l S
+n 0 30 m 481.2283 30 l S
+n 120.3071 0 m 120.3071 200 l S
+n 240.6142 0 m 240.6142 200 l S
+n 360.9213 0 m 360.9213 200 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 509.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Timing templates: -T2, -T3 and -T4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 433.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 59.8 Tm /F2 10.2 Tf 14 TL .338345 Tw (Nmap timing templates control how quickly probes are sent and how long the scanner waits. -T2 is slower and more) Tj T* 0 Tw .384513 Tw (cautious; -T3 is the normal default balance; -T4 is faster and can increase network load or missed responses on slow) Tj T* 0 Tw .59535 Tw (or unstable links. The actual duration depends on host count, ports, latency, filtering and packet loss. Therefore, the) Tj T* 0 Tw 1.22895 Tw (table below is a recording template: enter the measured duration and verified host/port results from your own lab) Tj T* 0 Tw (rather than inventing measurements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 347.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 80 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Template) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Expected behaviour) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Measured duration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 65 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Observed accuracy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (-T2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Cautious; longer waits) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (-T3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Normal/default balance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 25 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (-T4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 125.3071 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Faster; may be less tolerant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 245.6142 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365.9213 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Record actual result) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 80 m 481.2283 80 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 80 l S
+n 481.2283 0 m 481.2283 80 l S
+n 0 60 m 481.2283 60 l S
+n 0 40 m 481.2283 40 l S
+n 0 20 m 481.2283 20 l S
+n 120.3071 0 m 120.3071 80 l S
+n 240.6142 0 m 240.6142 80 l S
+n 360.9213 0 m 360.9213 80 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 318.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F2 9 Tf 11.5 TL (Repeat the same scan type, target range and port selection for each timing template. Keep other variables constant so that the) Tj T* (comparison is meaningful.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 8 0 R
+/F2-0 24 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 3945
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 126.1812 0 Td (HOST AND PORT DISCOVERY WITH NMAP) Tj T* -126.1812 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Wireshark explanation: why SYN scan is called stealth) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.200667 Tw (In a Wireshark capture, a typical SYN scan sequence for an open TCP port is: scanner ) Tj /F5 10.2 Tf 14 TL (\256) Tj /F2 10.2 Tf 14 TL ( target: SYN; target ) Tj /F5 10.2 Tf 14 TL (\256) Tj /F2 10.2 Tf 14 TL T* 0 Tw .25275 Tw (scanner: SYN/ACK; scanner ) Tj /F5 10.2 Tf 14 TL (\256) Tj /F2 10.2 Tf 14 TL ( target: RST. The connection does not proceed to the final ACK that would complete) Tj T* 0 Tw .190176 Tw (the handshake. This is the reason for the term half-open scan. A closed port commonly produces an RST response. A) Tj T* 0 Tw (filtered port may show no reply or an ICMP error.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (When is it no longer stealthy?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 590.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .609308 Tw (It is not stealthy from the perspective of network monitoring. A stateful firewall can log repeated SYN attempts, an) Tj T* 0 Tw -0.112625 Tw (IDS can identify scan patterns, and endpoint or network telemetry can record the packets. If a firewall logs incomplete) Tj T* 0 Tw 1.238308 Tw (connection attempts or a security rule alerts on many destination ports, the SYN scan is readily visible. A packet) Tj T* 0 Tw (capture is evidence of what occurred on the network; it does not prove that the activity was undetectable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 569.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (10% packet loss and UDP scan reliability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 521.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.8 Tm /F2 10.2 Tf 14 TL .23366 Tw (With 10% packet loss, some UDP probes or ICMP responses may be dropped. A closed UDP port might then appear) Tj T* 0 Tw -0.11747 Tw (open|filtered because its ICMP port-unreachable response never reaches the scanner. An open service may also appear) Tj T* 0 Tw (silent if its response is lost. This increases uncertainty and can produce false conclusions about port state.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 500.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Recommended adjustment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 438.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .607839 Tw (Repeat the scan at a cautious timing level, allow a longer timeout and compare repeated results. For example, run a) Tj T* 0 Tw 1.057134 Tw (second authorised scan with a more conservative timing template and a suitable retry count, then investigate ports) Tj T* 0 Tw 1.43021 Tw (whose states change. Repetition should be controlled to avoid unnecessary traffic. The report should explain that) Tj T* 0 Tw (repeated probes improve confidence but do not eliminate uncertainty on a lossy network.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 417.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Illustrative command for a controlled lab) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 397.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.8 Tm /F4 10.2 Tf 14 TL -0.250184 Tw (sudo nmap -sU -T2 --reason --stats-every 10s -oN udp_repeat.txt 192.168.56.0/24) Tj T* 0 Tw ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 27 0 R
+/F2 8 0 R
+/F2-0 28 0 R
+/F3 10 0 R
+/F4 11 0 R
+/F5 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 6194
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 208.1778 34.01575 Tm ( M. Atchaya | 192411088                                      Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 779.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 126.1812 0 Td (HOST AND PORT DISCOVERY WITH NMAP) Tj T* -126.1812 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 762.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 11 Tf 14 TL 152.1852 0 Td (M. Atchaya | Register No.: 192411088) Tj T* -152.1852 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 755.3701 cm
+Q
+q
+1 0 0 1 57.02362 735.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Recommended scan strategy for the hospital lab) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 659.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 59.8 Tm /F2 10.2 Tf 14 TL 1.97625 Tw (Begin by confirming the authorised IP range and identifying active hosts with a low-impact discovery method.) Tj T* 0 Tw .211809 Tw (Perform a TCP Connect scan where raw-packet privileges are unavailable or where a normal connection is preferred.) Tj T* 0 Tw .58035 Tw (Use a SYN scan for efficient TCP discovery when authorised and when elevated privileges are available. Run UDP) Tj T* 0 Tw .31637 Tw (checks against relevant services, especially DNS, while allowing for the longer timeout behaviour of UDP. Compare) Tj T* 0 Tw (the results and investigate ambiguous states rather than treating them as confirmed open or closed ports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 503.3701 cm
+q
+.85098 .886275 .952941 rg
+n 0 150 481.2283 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Stage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Action) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.6 Tm /F3 8.4 Tf 10 TL (Reason) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (1. Scope) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Confirm RoE, IP range and time window.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 115 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Prevents out-of-scope scanning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (2. Discovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Identify lab hosts and record responses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 95 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Builds an accurate asset list.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 75 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (3. TCP checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 75 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Run -sT and/or -sS on authorised hosts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 75 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Finds TCP services.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (4. UDP checks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Run -sU for relevant UDP ports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Checks connectionless services.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (5. Validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Repeat uncertain scans and compare outputs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Reduces false conclusions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (6. Reporting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 165.4094 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 11.8 Tm /F2 8.2 Tf 10 TL (Attach raw output, timing and packet) Tj T* (captures.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.8189 15 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 8.2 Tf 10 TL (Makes the assessment reproducible.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.466667 .466667 .466667 RG
+.45 w
+n 0 150 m 481.2283 150 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 150 l S
+n 481.2283 0 m 481.2283 150 l S
+n 0 130 m 481.2283 130 l S
+n 0 110 m 481.2283 110 l S
+n 0 90 m 481.2283 90 l S
+n 0 70 m 481.2283 70 l S
+n 0 50 m 481.2283 50 l S
+n 0 30 m 481.2283 30 l S
+n 160.4094 0 m 160.4094 150 l S
+n 320.8189 0 m 320.8189 150 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 483.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Sample reporting statement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 421.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL 1.588172 Tw (\223The lab scan strategy used TCP Connect, SYN and UDP techniques to compare service visibility and response) Tj T* 0 Tw .517257 Tw (behaviour. Timing templates were compared under identical lab conditions. UDP results were interpreted cautiously) Tj T* 0 Tw .966996 Tw (because silence can indicate either filtering or an unresponsive open service. No exploitation or production-system) Tj T* 0 Tw (testing was performed.\224) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Conclusion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 338.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 45.8 Tm /F2 10.2 Tf 14 TL .59066 Tw (No single scan type is best for every situation. TCP Connect is simple and broadly compatible, SYN is efficient for) Tj T* 0 Tw .756008 Tw (TCP discovery but remains detectable, and UDP is necessary for services that do not use TCP but may take longer) Tj T* 0 Tw 2.161853 Tw (and produce ambiguous states. A careful combination, repeated validation and clear recording of actual results) Tj T* 0 Tw (provide the most defensible assessment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 317.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F3 12 Tf 15 TL (Evidence checklist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 276.8701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F2 9 Tf 11.5 TL (Attach the full Nmap output for each scan, the measured -T2/-T3/-T4 durations, Wireshark packet captures, notes on packet loss and) Tj T* (the final justified scan strategy. The sample commands and tables in this answer are templates, not claims that scans have already) Tj T* (been executed.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 255.1353 754.0157 Tm
+(SUB CODE\072 ITA1429) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000193 00000 n 
+0000000280 00000 n 
+0000000329 00000 n 
+0000000617 00000 n 
+0000005017 00000 n 
+0000005124 00000 n 
+0000005231 00000 n 
+0000005340 00000 n 
+0000005448 00000 n 
+0000005557 00000 n 
+0000005663 00000 n 
+0000005741 00000 n 
+0000006033 00000 n 
+0000009401 00000 n 
+0000009509 00000 n 
+0000009618 00000 n 
+0000009910 00000 n 
+0000017884 00000 n 
+0000017992 00000 n 
+0000018101 00000 n 
+0000018393 00000 n 
+0000022391 00000 n 
+0000022499 00000 n 
+0000022608 00000 n 
+0000022900 00000 n 
+0000029147 00000 n 
+0000029255 00000 n 
+trailer
+<<
+/Size 29
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+29364
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [30 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 30 0 R] >> >> >>
+endobj
+29 0 obj
+<< /Length 24276 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‘jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^Æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:db45c6c1-e63d-4126-a933-41d80d786daf   ûjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-12-28T04:17:47.809463ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartv#flength^‘dnamenjumbf manifestcalgfsha256dhashX #â9Òiú„À∆Tâ≤›U’<vDnmˇÙ”è83cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:54237308-af57-4efd-85f3-1d6df0c0100etclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:db45c6c1-e63d-4126-a933-41d80d786daf/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ∏"≈E}˝
+™-ÊÏ\ÔbŸÉ¶y?i”–]ÿÊ¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX DÆñ$á˘ıasÉ≥«È≈÷œJG»ÀæXµ–Üihdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  ∫œi¯?ëÁ§±π0ra˝£D Z¸KÇΩ5Aj1˛±	 Ωzà2≥˜A'20261228041801.745463Z0Ä }÷} eéû†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" *Çú˘° £√OàYµF|>zÉG—è/¬©∏ıÈm)0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ'¨6påò|p&,‰Óm;à1
+™ﬂ¥#tVâwÍ∏œÖú££ à>F4-L≥ø•À*âÅÁg∂«£∞Ã:Öõ§¥E¥7vÖb1|k6µgbè8ÁoµÁˆΩïXÓë¸Tk=∆˝˜s'&&œ‘e$á¨ Q®\©í1Bì)∫§√ ©vqËı?Uü?¯:;Ωm’Åß"uÕ
+˛Q˝àc~	áŒÂTëàúEojQÚ”M˜¢∞m‘0ªÖÅ≤¡◊©&$î0câ#ô∫<-|∑IëŒT:¯ƒWé”¡∞s<%¥mJH
+-‡ªö∆◊gò-=ÂÁ‘…úæ‘ÃP;tì˚∫˜1Öü§¥Âìå√Kê/ÈÄ–ªk‘~z‚2ç9AÆé5Ö∂ŸÖ/I/ƒßÿT∂¥ÄäÀxh≈3qÁãVDÉxQâ¢ﬂLLœHpÄö›"VuÎ‘üÌò$^êP˛ã˛vSÕˇc†°£{ü[∆‡ˇ.ûÄd´^ØòmÇOnlt ∏ò#√Å%‹erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261227170759Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261227170759Z†20270103170758Z°"0 0	+020161229170759Z°#0!0	+0°´{fª‡®±x„πÙ˜ú0	*ÜHÜ˜ ÇÅ >Q£Qπ∂mÍBÛÖpr[Z2’2"©⁄ó.•yªãQ?¿î /¥‰6∆˙Â8 ±ﬁ©Ùèê}Ò∂û=P’C3mÈv≤R«„nÇ ø{—«áW;*ò·K|tf˚ºß4Qè7Ó}·ﬁÌ$ΩÂÕËy©åYl,éØ©Ñæ∑˙}d„›J|MhÇS˝å⁄ÚîOøô}¿øg,ÉèÂ¢{Å+–G~©)BCì‚–”ﬂ˜©!v‹$H∆±ÑIxœı$iiõêsÒ|Jh>ÓÄ€ÇTtW‹•±Ä¢‹°ò78U3jo◊âBÁßå”πè€cù≤I*»ÙÑj!7]C˜-Âe¸JØ˜»Ã·u'?[jÀomEuNoÖPóÜq¯ò≠N7ÀX’/wÌ*À˙ãŒå…c$–¢pˇ)KiBø±ó√∑_üÿ3åPÎX±S‘∂x|¡€Îe\ÿ˘Ófµèº[+†IÖ,k∆¬¬D¶)“ÍQ™•‡;zS!—QüÊZ7â†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY éÕ√_– "ia‰[˙Ï<0^ıã∑ÈF’ÓP÷û3’>R:J~0áñûÄP^£ÌKí§qW_} p‡>]Ñ(ΩlÊ–!H˜∏ôØÿ ÕB¥EÓôWÓPz»puÂ ˜PÉen≥Ωìäm∂&He≈ÇßyÉ¢Éx÷˙zW4r7⁄“„√Gèß2ñ¨-ñ;Ub^Àæ≤©·°‰àíÊjm9	”ÊN ZÍ‚:h7	<º\ÕÒoi∞“F>RË˙IGwAbd⁄π"©p¶océ(õª∑|t
+Ë–Övﬂ@Û∆º≥†ÓÑ,€]ûÆÔ9Ö9Œåâ„+63˘œEŒ⁄÷ŸÔ¨
+endstream
+endobj
+30 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 29 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000030023 00001 n 
+29 2
+0000030158 00000 n 
+0000054537 00000 n 
+trailer
+<< /Size 31 /Root 3 1 R /Prev 29364 >>
+startxref
+54733
+%%EOF
